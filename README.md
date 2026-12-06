@@ -10,10 +10,10 @@
 
 </div>
 
-PoliSee is a tool for quickly understanding how privacy policies and terms of service change over time. It helps researchers to find and organize documents from archives, and identify modifications to documents across versions.
+PoliSee is a tool for quickly understanding how privacy policies and terms of service change over time. It helps researchers find and organize documents from archives, and identify modifications between document versions.
 
 > [!NOTE]
-> PoliSee is still in development. Watch this repository to hear when it's released.
+> PoliSee is still in development. Coming Soon.
 
 <p align="center"><sub>Built by Elkenson for research.</sub></p>
 
