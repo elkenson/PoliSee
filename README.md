@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>PoliSee <img src="./assets/elkbot-reading-policy.svg" alt="" width="84"></h1>
+<h1>PoliSee <img src="./elkbot-reading-policy.svg" alt="" width="84"></h1>
 
 **See how privacy policies and terms of service change over time.**
 
